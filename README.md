@@ -69,7 +69,7 @@ pdf-chat-assistant/
 
 1. **Clone the project**
    ```bash
-   git clone https://github.com/<your-username>/pdf-chat-assistant.git
+   git clone https://github.com/ishakoolwal/pdf-chat-assistant.git
    cd pdf-chat-assistant
    ```
 
