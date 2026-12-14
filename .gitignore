@@ -1,0 +1,15 @@
+# Secret API key - NEVER upload this
+.env
+
+# Virtual environment (anyone can recreate it from requirements.txt)
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Editor / OS files
+.vscode/
+.DS_Store
+Thumbs.db

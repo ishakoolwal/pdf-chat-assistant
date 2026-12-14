@@ -1,0 +1,7 @@
+# Let Git handle line endings for text files automatically
+* text=auto
+
+# PDFs and images are binary: never change their bytes
+*.pdf binary
+*.png binary
+*.jpg binary

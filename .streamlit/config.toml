@@ -1,0 +1,11 @@
+# Streamlit settings: the app's colors and font.
+[theme]
+base = "light"
+primaryColor = "#6C5CE7"            # buttons, links, highlights (purple)
+backgroundColor = "#F6F5FB"         # main page background
+secondaryBackgroundColor = "#FFFFFF" # sidebar and input boxes
+textColor = "#1F2335"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"             # hide developer menu items
