@@ -6,8 +6,6 @@ Built with Python, Streamlit, pypdf and the Groq API.
 
 ![Screenshot of the PDF Chat Assistant](screenshots/app.png)
 
-> *Screenshot: run the app and save a screenshot as `screenshots/app.png`.*
-
 ---
 
 ## ✨ Features
