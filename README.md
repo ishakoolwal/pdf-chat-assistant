@@ -56,7 +56,8 @@ pdf-chat-assistant/
 ├── .streamlit/
 │   └── config.toml     # Theme colors
 ├── samples/
-│   └── sample.pdf      # A small sample PDF (a fictional company handbook)
+│   ├── sample.pdf          # 4-page fictional company handbook
+│   └── library_report.pdf  # 10-page fictional library annual report
 ├── screenshots/        # Screenshots for this README
 ├── requirements.txt    # Python libraries
 ├── .env.example        # Template for your API key
@@ -133,4 +134,4 @@ python ai_helper.py path/to/your.pdf                     # ...or with any PDF
 
 ## 📝 Note
 
-The sample PDF describes a **fictional** company and is only for testing.
+The sample PDFs describe a **fictional** company and a **fictional** library, and are only for testing.
